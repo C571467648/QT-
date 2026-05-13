@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/Rolling sound.wav</file>
+        <file>res/logo.png</file>
+        <file>res/fankui.jpg</file>
+        <file>res/template.xlsx</file>
+    </qresource>
+</RCC>
